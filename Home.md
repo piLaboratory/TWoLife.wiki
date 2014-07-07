@@ -19,7 +19,7 @@ Este é o repositório principal do projeto The Walk of Life (**TWoLife**). Usam
 * Se estiver trabalhando em um _issue_, indique isso com um assigment para você.
 * Quando encerrarem um _issue_, indiquem isso (_close_).
 
-## Para começar
+## Set up
 * Leia o [guia rápido do GitHub](https://help.github.com/categories/54/articles)
 * Instale git (e interfaces se quiser) em seu computador: https://help.github.com/articles/set-up-git
 * Cadastre-se no GitHub: https://help.github.com/articles/signing-up-for-a-new-github-account
