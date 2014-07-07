@@ -1,26 +1,26 @@
 ## Ciclo de trabalho
 1. Em seu computador, vá para o diretório de sua cópia local do seu fork. Você deve estar no ramo principal (master), que deve estar sincronizado com sua cópia no GitHub. Para verificar use
 
-> git status
+`git status`
 
 Que deve retornar
 
-> On branch master
-> Your branch is up-to-date with 'origin/master'.
+`On branch master`
+`Your branch is up-to-date with 'origin/master'`.
 
 2. Se sua cópia local estiver desatualizada em relação à do GitHub faça um pull
 
-> git pull
+`git pull`
 
 3. Se sua cópia local estiver avançada em relação à do GitHub siga os passos 6 a 8
 
 4. Atualize seu fork com eventuais mudanças já adicionadas no site do projeto ():
 
-> git fetch upstream
-> # Fetches any new changes from the original repository
+`git fetch upstream`
+`# Verifica e indica para commit eventuais modificações em sau cópia no GitHub`
 
-> git merge upstream/master
-> # Merges any changes fetched into your working files
+`git merge upstream/master`
+`# Faz o merge com sua cópia local. Pode haver mecessidade de resolução de conflitos manual.`
 
 5. Trabalhe na sua cópia local. 
 
