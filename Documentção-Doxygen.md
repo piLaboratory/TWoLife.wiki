@@ -31,7 +31,7 @@ A cada vez que o código ou comentários sofrem mudanças que afetem a documenta
 
 * Pronto! Agora temos um diretório **html** para receber os arquivos gerados pelo Doxygen e enviá-los ao branch **gh-pages** no GitHub. **Não edite nada neste diretório**, o Doxygen fará o serviço. 
 
-## Atualização da documentação Doxyfile (toda vez que alterar documentação)
+## 2. Atualização da documentação Doxyfile (toda vez que alterar documentação)
 
 * Trabalhe nos códigos do branch **master** do diretório raiz de sua cópia local, conforme o [[ciclo de trabalho nos forks|Ciclo-de-trabalho-em-seu-fork]].
 
