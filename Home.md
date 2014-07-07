@@ -31,19 +31,15 @@ Este é o repositório principal do projeto The Walk of Life (**TWoLife**). Usam
 5. Faça o [[setup para documentação Doxygen|Documentação-Doxygen#1-preparação-dos-diretórios-basta-uma-vez]].
 
 ## Ciclo de trabalho
-1. Em seu fork
-  1. [[No programa|Ciclo-de-trabalho-em-seu-fork]]
-  2. [[Na documentação|Documentação-Doxygen#2-atualização-da-documentação-doxyfile-toda-vez-que-alterar-documentação]] 
-2. No repositório principal
-  1. [[Submetendo mudanças ao projeto principal|pull-requests]]
+1. **Fork:** implemente suas tarefas em sua [[cópia de trabalho|Ciclo-de-trabalho-em-seu-fork]]
+2. **Pull-request**: quando concluir uma tarefa[[submeta ao projeto principal|pull-requests]]
+3. **Merge**: [avalie](https://help.github.com/articles/using-pull-requests) e [conclua](https://help.github.com/articles/merging-a-pull-request)as mudanças propostas pela equipe.
 
 ## Links
 ### Projeto
 * [Site (gerado pelo Doxygen)](http://pilaboratory.github.io/TWoLife/)
 * [Issues](https://github.com/piLaboratory/TWoLife/issues)
 * [Repositório](https://github.com/piLaboratory/TWoLife)
-
-
 
 ### Ajuda
 * [Guia rápido git](http://rogerdudler.github.io/git-guide/index.pt_BR.html)
