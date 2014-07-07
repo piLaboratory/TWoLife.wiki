@@ -41,7 +41,7 @@ A cada vez que o código ou comentários sofrem mudanças que afetem a documenta
 
 `git status`
 
-* EM caso positivo, adicione as mudanças e faça o commit
+* Em caso positivo, adicione as mudanças e faça o commit
 
 `git add *`
 
