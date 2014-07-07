@@ -20,6 +20,7 @@ Este é o repositório principal do projeto The Walk of Life (**TWoLife**). Usam
 * Quando encerrarem um _issue_, indique isso (_close_).
 
 ## Para começar
+* Leia o [guia rápido do GitHub](https://help.github.com/categories/54/articles)
 * Instale git (e interfaces se quiser) em seu computador: https://help.github.com/articles/set-up-git
 * Cadastre-se no GitHub: https://help.github.com/articles/signing-up-for-a-new-github-account
 * Crie seu fork do TWoLife: 
