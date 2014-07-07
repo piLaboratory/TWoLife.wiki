@@ -10,6 +10,7 @@ e então
 Que deve responder:
 
 `Already on 'master'`
+
 `Your branch is up-to-date with 'origin/master'.`
 
 Caso contrário, incorpore as modificações da cópia remota à sua cópia local do branch **master**:
@@ -18,7 +19,7 @@ Caso contrário, incorpore as modificações da cópia remota à sua cópia loca
 
 E repita o mesmo para o branch **gh-pages**:
 
-`git checkout master`
+`git checkout gh-pages`
 
 E se a mensagem indicar faça o merge com
 
