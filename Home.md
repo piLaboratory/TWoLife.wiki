@@ -33,7 +33,7 @@ Este é o repositório principal do projeto The Walk of Life (**TWoLife**). Usam
 ## Ciclo de trabalho
 1. **Fork:** implemente suas tarefas em sua [[cópia de trabalho|Ciclo-de-trabalho-em-seu-fork]]
 2. **Pull-request**: quando concluir uma tarefa[[submeta ao projeto principal|pull-requests]]
-3. **Merge**: [avalie](https://help.github.com/articles/using-pull-requests) e [resolva](https://help.github.com/articles/merging-a-pull-request) __pull-requests__ e outras propostas da equipe.
+3. **Merge**: [avalie](https://help.github.com/articles/using-pull-requests) e [resolva](https://help.github.com/articles/merging-a-pull-request) __pull-requests__ de outras pessoas da equipe.
 
 ## Links
 ### Projeto
