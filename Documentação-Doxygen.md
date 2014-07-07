@@ -49,4 +49,4 @@ A cada vez que o código ou comentários sofrem mudanças que afetem a documenta
 
 * Por fim, ainda neste diretório e brach, envie as mudanças para sua cópia do fork no GitHub
 
-'git pull`
+`git pull`
