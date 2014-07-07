@@ -11,13 +11,13 @@ Este é o repositório principal do projeto The Walk of Life (**TWoLife**). Usam
 6. Reuniões presenciais de planejamento, quando a equipe sentir a ncessidade.
 
 ### Boas práticas
-* Estude os recursos de interação remota do GitHub e utilize-os para interagir com a equipe.
+* Estude os recursos de interação remota do GitHub e utilize-os para trabalhar com a equipe.
 * Inteire-se de todo o andamento do projeto e não apenas de suas tarefas.
 * Faça todas as solicitações (inclusive de reuniões presenciais) pela ferramenta de [[issues|https://github.com/piLaboratory/TWoLife/issues]] do GitHub.
 * Visite regularmente o repositório para verificar _issues_ e _pull requests_.
 * Sempre que possível indique pessoas para _issues_ que criar ou participar (opção de _assigment_).
 * Se estiver trabalhando em um _issue_, indique isso com um assigment para você.
-* Quando encerrarem um _issue_, indique isso (_close_).
+* Quando encerrarem um _issue_, indiquem isso (_close_).
 
 ## Para começar
 * Leia o [guia rápido do GitHub](https://help.github.com/categories/54/articles)
