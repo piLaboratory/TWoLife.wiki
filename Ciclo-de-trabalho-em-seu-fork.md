@@ -1,4 +1,5 @@
 ## 0. Cópias local e remota sincronizadas
+
 Em seu computador, vá para o diretório de sua cópia local do seu fork. Você deve estar no ramo principal (**master**). O outro ramo é o **gh-pages**. Ambos devem estar sincronizados com a cópia de seu fork no GitHub. Verifique com os comandos
 
 `git fetch origin`
@@ -27,7 +28,7 @@ E se a mensagem indicar faça o merge com
 
 ## 1. Atualize sua cópia local em relação ao projeto principal
 
-Ok, sua cópia de trabalho (fork) local está sincronizada com remota, em sua conta GitHub. Mas o repositório do projeto ( de onde você fez o fork, https://github.com/piLaboratory/TWoLife) pode ter recebido modificações que você ainda não incorporou à sua cópia local. Antes de começar seu trabalho, incorpore também estas modificações.
+Ok, sua cópia de trabalho (fork) local está sincronizada com a cópia remota, em sua conta GitHub. Mas o repositório do projeto ( de onde você fez o fork, https://github.com/piLaboratory/TWoLife) pode ter recebido modificações que você ainda não incorporou à sua cópia local. Antes de começar seu trabalho, incorpore também estas modificações.
 
 Primeiro adicione para commit eventuais modificações que ocorreram no repositório do projeto original: 
 
@@ -37,20 +38,23 @@ Agora vá para a cópia local de seu branch **master**
 
 `git checkout master`
 
-Uma mensagem indicará se houve modificações. Faça o merge com a sua cópia local (pode pedir solução manual de conflitos):
+Faça o merge com a sua cópia local 
 
 `git merge upstream/master`
+
+Uma mensagem indicará se houve modificações. Se houver o merge tentará incorporá-las à sua cópia local. Em alguns casos o merge pode indicar solução manual de conflitos.
 
 Agora faça o mesmo para a cópia local de seu branch **gh-pages**
 
 `git checkout gh-pages`
+
 `git merge upstream/gh-pages`
 
 ## 2. Verifique pendências em sua cópia local
+
 Você pode ter commits pendentes do passo anterior, ou de modificações anteriores que você esqueceu de enviar. Para verificar use
 
 `git checkout master`
-`git status`
 
 Se você receber a mensagem
 
@@ -70,10 +74,15 @@ Está tudo atualizado, siga para o passo 3. Se a mensagem for diferente veja aba
   1. **NÃO** : O que você está fazendo aqui? Vá para a seção 3 , abaixo. 
   2. **SIM** : Envie os commits locais para sua cópia remota do fork no GitHub com `git push origin master`.
 
+Agora verifique mesmo para a cópia local do branch **gh-pages**
+
+`git checkout gh-pages`
+
+e repita os procedimentos acima.
 
 ## 3. Faça modificações em seu fork
 
-Ufa! Agora o que ineteressa. Trabalhe nos arquivos de sua cópia local. Ao terminar adicione as modificações para commit:
+Ufa! Agora o que interessa. Trabalhe nos arquivos de sua cópia local. Ao terminar adicione as modificações para commit:
 
 `git add *`
 
