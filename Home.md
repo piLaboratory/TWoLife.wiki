@@ -35,9 +35,9 @@ Este é o repositório principal do projeto The Walk of Life (**TWoLife**). Usam
 
 ## Links
 ### Projeto
-* [site (gerado pelo Doxygen)](http://pilaboratory.github.io/TWoLife/)
-* [issues](https://github.com/piLaboratory/TWoLife/issues)
-* [Repository](https://github.com/piLaboratory/TWoLife)
+* [Site (gerado pelo Doxygen)](http://pilaboratory.github.io/TWoLife/)
+* [Issues](https://github.com/piLaboratory/TWoLife/issues)
+* [Repositório](https://github.com/piLaboratory/TWoLife)
 
 ### Ajuda
 * [Guia rápido git](http://rogerdudler.github.io/git-guide/index.pt_BR.html)
