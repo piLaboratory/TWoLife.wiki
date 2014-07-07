@@ -39,14 +39,14 @@ A cada vez que o código ou comentários sofrem mudanças que afetem a documenta
 
 * Mude para o diretório **html**. Verifique que você está no branch **gh-pages** e se houve mudanças nos arquivos com 
 
-`git status`
+`git checkout gh-pages`
 
 * Em caso positivo, adicione as mudanças e faça o commit
 
 `git add *`
 
-`git commit -m "atualizacao dos docs de Doxygen`
+`git commit -m "atualizacao dos docs de Doxygen"`
 
-* Por fim, ainda neste diretório e brach, envie as mudanças para sua cópia do fork no GitHub
+* Por fim, ainda neste diretório e branch, envie as mudanças para sua cópia do fork no GitHub
 
 `git pull`
