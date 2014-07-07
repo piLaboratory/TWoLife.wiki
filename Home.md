@@ -31,7 +31,7 @@ Este é o repositório principal do projeto The Walk of Life (**TWoLife**). Usam
 
 ## Ciclo de trabalho
 * [[Em seu fork|Ciclo-de-trabalho-em-seu-fork]]
-* Submetendo mudanças ao projeto principal: https://help.github.com/articles/using-pull-requests
+* [[Submetendo mudanças ao projeto principal|pull-requests]]
 
 ## Links
 ### Projeto
