@@ -15,14 +15,14 @@ Está tudo atualizado, siga para o passo 2. Se a mensagem for diferente veja se�
 Se isso aconteceu logo de saída você não seguiu todo o ciclo de trabalho indicado aqui ...
 Ok, acontece. Abaixo árvore de decisão e comandos para resolver:
 
-1. Há modificações não adicionadas para commit?
+*. Há modificações não adicionadas para commit?
   * **NÃO** : vá para próximo passo
   * **SIM** : digite `git add *` e vá para o próximo passo
-2. Arquivos na cópia local sem commit?
+*. Arquivos na cópia local sem commit?
   * **NÃO** : vá para próximo passo
   * **SIM** : Faça o commit com o comando `git commit -m "mensagem clara e informativa"`e siga para o próximo passo.
-3. Cópia remota desatualizada?
-  * **NÃO** : O que você está fazendo aqui? Vá para o passo 2. 
+*. Cópia remota desatualizada?
+  * **NÃO** : O que você está fazendo aqui? Vá para a seção 2 , abaixo. 
   * **SIM** : Envie os commits locais para sua cópia remota do fork no GitHub com `git push origin master`.
 
 ## 2. Atualize sua cópia local em relação ao projeto principal
