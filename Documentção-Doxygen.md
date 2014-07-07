@@ -37,16 +37,16 @@ A cada vez que o código ou comentários sofrem mudanças que afetem a documenta
 
 * Quando terminar, execute o Doxygen. Isto vai atualizar a documentação no diretório **html**.
 
-* Mude para o diretório **html**. Verifique se houve mudanças nos arquivos com 
+* Mude para o diretório **html**. Verifique que você está no branch **gh-pages** e se houve mudanças nos arquivos com 
 
 `git status`
 
-* Se há mudanças, adicione-as e faça o commit
+* EM caso positivo, adicione as mudanças e faça o commit
 
 `git add *`
 
 `git commit -m "atualizacao dos docs de Doxygen`
 
-* Por fim, ainda neste diretório envie as mudanças para sua cópia do fork no GitHub
+* Por fim, ainda neste diretório e brach, envie as mudanças para sua cópia do fork no GitHub
 
-'git pull'
+'git pull`
