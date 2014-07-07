@@ -9,11 +9,11 @@ Se você receber a mensagem
 
 `Your branch is up-to-date with 'origin/master'`.
 
-Está tudo atualizado, siga para o passo 2.
+Está tudo atualizado, siga para o passo 2. Se a mensagem for diferente veja seção seguinte.
 
-Se a mensagem for diferente você não seguiu todo o ciclo de trabalho indicado aqui ...
-
-Ok, acontece. Abaixo árvore de decisão e comandos para resolver
+### Apenas se suas cópias não estão atualizadas
+Se isso aconteceu logo de saída você não seguiu todo o ciclo de trabalho indicado aqui ...
+Ok, acontece. Abaixo árvore de decisão e comandos para resolver:
 
 1. Há modificações não adicionadas para commit?
   * **NÃO** : vá para próximo passo
@@ -22,7 +22,7 @@ Ok, acontece. Abaixo árvore de decisão e comandos para resolver
   * **NÃO** : vá para próximo passo
   * **SIM** : Faça o commit com o comando `git commit -m "mensagem clara e informativa"`e siga para o próximo passo.
 3. Cópia remota desatualizada?
-  * **NÃO** : então sua cópia local e remota do fork estão sincronizadas.
+  * **NÃO** : O que você está fazendo aqui? Vá para o passo 2. 
   * **SIM** : Envie os commits locais para sua cópia remota do fork no GitHub com `git push origin master`.
 
 ## 2. Atualize sua cópia local em relação ao projeto principal
