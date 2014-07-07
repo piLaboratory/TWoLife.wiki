@@ -3,27 +3,29 @@ Em seu computador, vá para o diretório de sua cópia local do seu fork. Você 
 
 `git status`
 
-Que deve retornar
+Se você receber a mensagem
 
 `On branch master`
 
 `Your branch is up-to-date with 'origin/master'`.
 
-### Cópia local desatualizada
-Se sua cópia local está desatualizada em relação á remota você não seguiu todo o ciclo de trabalho ...
+Está tudo atualizado, siga para o passo 2.
 
-Ok, acontece. Se há arquivos não indicados para commit indique-os com
+Se a mensagem for diferente você não seguiu todo o ciclo de trabalho indicado aqui ...
 
-`git pull`
+Ok, acontece. Abaixo árvore de decisão e comandos para resolver
 
-Se todos os arquivos estão indicados mas falta fazer commit faça com:
+### Há modificações não adicionadas para commit?
+* **NÃO** : vá para próximo passo
+* **SIM** : digite `git add *` e vá para o próximo passo
 
-`git commit -m "mensagem clara e informativa" `
+### Arquivos na cópia local sem commit?
+* **NÃO** : vá para próximo passo
+* **SIM** : Faça o commit com o comando `git commit -m "mensagem clara e informativa"`e siga para o rpóximo passo.
 
-E por fim se está tudo indicado e com commit envie para sua cópia remota do fork no GitHub com
-
-`git push origin master`
-
+### Cópia remota desatualizada?
+* **NÃO** : então sua cópia local e remota do fork estão sincronizadas.
+* **SIM** : Envie os commits locais para sua cópia remota do fork no GitHub com `git push origin master`.
 
 ## 2. Atualize sua cópia local em relação ao projeto principal
 
@@ -45,7 +47,7 @@ Trabalhe nos arquivos de sua cópia local. Ao terminar adicione as modificaçõe
 
 E então faça commit em sua cópia local (comentários informativos, por favor)
 
-`git commit -m "comentário" `
+`git commit -m "comentário claro e informativo" `
 
 ## Envie as modificações para sua cópia do fork no GitHub
 
