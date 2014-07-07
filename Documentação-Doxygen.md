@@ -33,8 +33,6 @@ A cada vez que o código ou comentários sofrem mudanças que afetem a documenta
 
 ## 2. Atualização da documentação Doxyfile (toda vez que alterar documentação)
 
-* Trabalhe nos códigos do branch **master** do diretório raiz de sua cópia local, .
-
 * Quando terminar [[o trabalho nos arquivos do branch master|Ciclo-de-trabalho-em-seu-fork]] , execute o Doxygen. Isto vai atualizar a documentação no diretório **html**.
 
 * Em seu diretório local, mude para o diretório **html**, criado e configurado conforme o [[passo 1|Documentação-Doxygen#1-preparação-dos-diretórios-basta-uma-vez]]. 
