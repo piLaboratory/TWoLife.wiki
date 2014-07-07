@@ -21,14 +21,14 @@ Este é o repositório principal do projeto The Walk of Life (**TWoLife**). Usam
 * Sempre que alterar códigos e comentários rode o Doxygen e verifique se houve mudanças na documentação (detalhes [[aqui|Documentação-Doxygen]]).
 
 ## Set up
-* Leia o [guia rápido do GitHub](https://help.github.com/categories/54/articles)
-* Instale git (e interfaces se quiser) em seu computador: https://help.github.com/articles/set-up-git
-* Cadastre-se no GitHub: https://help.github.com/articles/signing-up-for-a-new-github-account
-* Crie seu fork do TWoLife: 
-  * Faça login no GitHub
-  * Vá para o repositório do projeto (https://github.com/piLaboratory/TWoLife)
-  * Clique em _fork_ e siga as instruções em https://help.github.com/articles/fork-a-repo, substituindo o repositório "Spoon-knife" pelo do nosso projeto.
-* Setup para documentação [[Doxygen|Documentação-Doxygen#1-preparação-dos-diretórios-basta-uma-vez]].
+1. Leia o [guia rápido do GitHub](https://help.github.com/categories/54/articles)
+2. Instale git (e interfaces se quiser) em seu computador: https://help.github.com/articles/set-up-git
+3. Cadastre-se no GitHub: https://help.github.com/articles/signing-up-for-a-new-github-account
+4. Crie seu fork do TWoLife: 
+  a. Faça login no GitHub
+  b. Vá para o repositório do projeto (https://github.com/piLaboratory/TWoLife)
+  c. Clique em _fork_ e siga as instruções em https://help.github.com/articles/fork-a-repo, substituindo o repositório "Spoon-knife" pelo do nosso projeto.
+5. Faça o [[setup para documentação Doxygen|Documentação-Doxygen#1-preparação-dos-diretórios-basta-uma-vez]].
 
 ## Ciclo de trabalho
 * [[Em seu fork|Ciclo-de-trabalho-em-seu-fork]]
