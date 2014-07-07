@@ -37,7 +37,7 @@ Se houve modificações, faaça o merge com a sua cópia local (pode pedir solu�
 
 `git merge upstream/master`
 
-## Faça modificações em seu fork
+## 3. Faça modificações em seu fork
 
 Trabalhe nos arquivos de sua cópia local. Ao terminar adicione as modificações para commit:
 
@@ -47,11 +47,11 @@ E então faça commit em sua cópia local (comentários informativos, por favor)
 
 `git commit -m "comentário claro e informativo" `
 
-## Envie as modificações para sua cópia do fork no GitHub
+## 4. Envie as modificações para sua cópia do fork no GitHub
 
 `git push origin master`
 
 Enquanto estiver trabalhando numa tarefa esta é a maneira de manter seu fork. Quando terminar a tarefa solicite um pull request para adicionar seu trabalho ao projeto principal.
 
-## Finalizou uma tarefa?
-Hora de solicitar um merge com o projeto original. Veja aqui.
+## 5. Finalizou uma tarefa?
+Hora de solicitar um merge com o projeto original. Veja [[aqui|pull-request]].
