@@ -1,6 +1,5 @@
 ## Ciclo de trabalho
 1. Em seu computador, vá para o diretório de sua cópia local do seu fork. Você deve estar no ramo principal (master), que deve estar sincronizado com sua cópia no GitHub. Para verificar use
-
 `git status`
 
 Que deve retornar
