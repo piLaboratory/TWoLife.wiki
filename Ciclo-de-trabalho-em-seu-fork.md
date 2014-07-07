@@ -15,17 +15,15 @@ Se a mensagem for diferente você não seguiu todo o ciclo de trabalho indicado 
 
 Ok, acontece. Abaixo árvore de decisão e comandos para resolver
 
-### Há modificações não adicionadas para commit?
-* **NÃO** : vá para próximo passo
-* **SIM** : digite `git add *` e vá para o próximo passo
-
-### Arquivos na cópia local sem commit?
-* **NÃO** : vá para próximo passo
-* **SIM** : Faça o commit com o comando `git commit -m "mensagem clara e informativa"`e siga para o rpóximo passo.
-
-### Cópia remota desatualizada?
-* **NÃO** : então sua cópia local e remota do fork estão sincronizadas.
-* **SIM** : Envie os commits locais para sua cópia remota do fork no GitHub com `git push origin master`.
+1. Há modificações não adicionadas para commit?
+  * **NÃO** : vá para próximo passo
+  * **SIM** : digite `git add *` e vá para o próximo passo
+2. Arquivos na cópia local sem commit?
+  * **NÃO** : vá para próximo passo
+  * **SIM** : Faça o commit com o comando `git commit -m "mensagem clara e informativa"`e siga para o próximo passo.
+3. Cópia remota desatualizada?
+  * **NÃO** : então sua cópia local e remota do fork estão sincronizadas.
+  * **SIM** : Envie os commits locais para sua cópia remota do fork no GitHub com `git push origin master`.
 
 ## 2. Atualize sua cópia local em relação ao projeto principal
 
