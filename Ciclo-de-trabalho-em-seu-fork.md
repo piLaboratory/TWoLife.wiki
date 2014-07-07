@@ -26,7 +26,8 @@ E por fim se está tudo indicado e com commit envie para sua cópia remota do fo
 
 
 ## 2. Atualize sua cópia local em relação ao projeto principal
-O ([repositório do projeto](https://github.com/piLaboratory/TWoLife)) pode ter recebido modificações. Antes de começar seu trabalho, incorpore estas modificações.
+
+O repositório do projeto (https://github.com/piLaboratory/TWoLife) pode ter recebido modificações. Antes de começar seu trabalho, incorpore estas modificações.
 
 Primeiro adicione para commit eventuais modificações que ocorreram no repositório do projeto original (de onde você fez seu fork): 
 
