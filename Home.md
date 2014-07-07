@@ -34,7 +34,8 @@ Este é o repositório principal do projeto The Walk of Life (**TWoLife**). Usam
 1. Em seu fork
   1. [[No programa|Ciclo-de-trabalho-em-seu-fork]]
   2. [[Na documentação|Documentação-Doxygen#2-atualização-da-documentação-doxyfile-toda-vez-que-alterar-documentação]] 
-2. [[Submetendo mudanças ao projeto principal|pull-requests]]
+2. No repositório principal
+  1. [[Submetendo mudanças ao projeto principal|pull-requests]]
 
 ## Links
 ### Projeto
