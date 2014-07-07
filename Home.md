@@ -5,10 +5,10 @@ Este é o repositório principal do projeto The Walk of Life (**TWoLife**). Usam
 ### Método de trabalho
 1. Cada participante tem uma cópia do projeto (fork), onde faz suas mudanças;
 2. As mudanças são submetidas ao projeto principal **apenas** por [pull requests](https://help.github.com/articles/using-pull-requests);
-3. O _pull resquest_ deve ser aprovado por pelo menos um outro participante;
-4. Os _pull resquest_ aprovados são incorporados([merged](https://help.github.com/articles/merging-a-pull-request)) por um participante **que não seja o que propôs** (pode ser um dos que aprovou).
+3. O _pull requests_ deve ser aprovado por pelo menos um outro participante;
+4. Os _pull requests_ aprovados são incorporados([merged](https://help.github.com/articles/merging-a-pull-request)) por um participante **que não seja o que propôs** (pode ser um dos que aprovou).
 5. Tarefas e problemas são geridos colaborativamente com a ferramenta de [issues](https://github.com/piLaboratory/TWoLife/issues) do GitHub.
-6. Reuniões presenciais de planejamento, quando a equipe sentir a ncessidade.
+6. Reuniões presenciais de planejamento, quando a equipe sentir a necessidade.
 
 ### Boas práticas
 * Estude os recursos de interação remota do GitHub e utilize-os para trabalhar com a equipe.
@@ -20,7 +20,7 @@ Este é o repositório principal do projeto The Walk of Life (**TWoLife**). Usam
 * Quando encerrarem um _issue_, indiquem isso (_close_).
 * Sempre que alterar códigos e comentários rode o Doxygen e verifique se houve mudanças na documentação (detalhes [[aqui|Documentação-Doxygen]]).
 
-## Set up
+## Instalação
 1. Leia o [guia rápido do GitHub](https://help.github.com/categories/54/articles)
 2. Instale git (e interfaces se quiser) em seu computador: https://help.github.com/articles/set-up-git
 3. Cadastre-se no GitHub: https://help.github.com/articles/signing-up-for-a-new-github-account
