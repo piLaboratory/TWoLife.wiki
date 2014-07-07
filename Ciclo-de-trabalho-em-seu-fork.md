@@ -51,7 +51,7 @@ E então faça commit em sua cópia local (comentários informativos, por favor)
 
 `git push origin master`
 
-Enquanto estiver trabalhando numa tarefa esta é a maneira de manter seu fork. Quando terminar a tarefa solicite um pull request para adicionar seu trabalho ao projeto princpal.
+Enquanto estiver trabalhando numa tarefa esta é a maneira de manter seu fork. Quando terminar a tarefa solicite um pull request para adicionar seu trabalho ao projeto principal.
 
 ## Finalizou uma tarefa?
 Hora de solicitar um merge com o projeto original. Veja aqui.
