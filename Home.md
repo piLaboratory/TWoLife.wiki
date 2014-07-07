@@ -6,7 +6,7 @@ Este é o repositório principal do projeto The Walk of Life (**TWoLife**). Usam
 1. Cada participante tem uma cópia do projeto (fork), onde faz suas mudanças;
 2. As mudanças são submetidas ao projeto principal **apenas** por [pull requests](https://help.github.com/articles/using-pull-requests);
 3. O _pull resquest_ deve ser aprovado por pelo menos um outro participante;
-4. Os _pull resquest_ aprovados são combinados (merged) por um participante **que não seja o que propôs** (pode ser um dos que aprovou).
+4. Os _pull resquest_ aprovados são combinados ( [merged](https://help.github.com/articles/merging-a-pull-request) ) por um participante **que não seja o que propôs** (pode ser um dos que aprovou).
 5. Tarefas e problemas são geridos colaborativamente com a ferramenta de [issues](https://github.com/piLaboratory/TWoLife/issues) do GitHub.
 6. Reuniões presenciais de planejamento, quando a equipe sentir a ncessidade.
 
