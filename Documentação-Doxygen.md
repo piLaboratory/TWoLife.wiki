@@ -33,11 +33,9 @@ A cada vez que o código ou comentários sofrem mudanças que afetem a documenta
 
 ## 2. Atualização da documentação Doxyfile (toda vez que alterar documentação)
 
-* Quando terminar [[o trabalho nos arquivos do branch master|Ciclo-de-trabalho-em-seu-fork]] , execute o Doxygen. Isto vai atualizar a documentação no diretório **html**.
+* Quando terminar [[o trabalho nos arquivos do branch master|Ciclo-de-trabalho-em-seu-fork]] , execute o Doxygen. Isto vai atualizar a documentação no diretório **html**, criado e configurado conforme o [[passo 1|Documentação-Doxygen#1-preparação-dos-diretórios-basta-uma-vez]], acima.
 
-* Em seu diretório local, mude para o diretório **html**, criado e configurado conforme o [[passo 1|Documentação-Doxygen#1-preparação-dos-diretórios-basta-uma-vez]]. 
-
-* No diretório **htnl** verifique que você está no branch **gh-pages** e se houve mudanças nos arquivos com 
+* Em seu diretório local, mude para o diretório **html**, Verifique que você está no branch **gh-pages** e se houve mudanças nos arquivos com 
 
 `git checkout gh-pages`
 
