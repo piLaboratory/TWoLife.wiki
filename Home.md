@@ -1,6 +1,23 @@
-# The Walk of Life
+## Como isso funciona?
 
-Este é o repositório principal do projeto. **Não faça moidificações diretamente nele**. Faça uma cópia do projeto (_fork_) em sua conta GitHub e então use-a para propor modificações com _pull requests_.
+Este é o repositório principal do projeto The Walk of Life (**TWoLife**). Usamos o GitHub para programar colaborativamente o projeto.  
+
+### Método de trabalho
+1. Cada participante tem uma cópia do projeto (fork), onde faz suas mudanças;
+2. As mudanças são submetidas ao projeto principal **apenas** por [pull requests](https://help.github.com/articles/using-pull-requests);
+3. O _pull resquest_ deve ser aprovado por pelo menos um outro participante;
+4. Os _pull resquest_ aprovados são combinados (merged) por um participante **que não seja o que propôs** (pode ser um dos que aprovou).
+5. Tarefas e problemas são geridos colaborativamente com a ferramenta de [issues](https://github.com/piLaboratory/TWoLife/issues) do GitHub.
+6. Reuniões presenciais de planejamento, quando a equipe sentir a ncessidade.
+
+### Boas práticas
+* Estude os recursos de interação remota do GitHub e utilize-os para interagir com a equipe.
+* Inteire-se de todo o andamento do projeto e não apenas de suas tarefas.
+* Faça todas as solicitações (inclusive de reuniões presenciais) pela ferramenta de [[issues|https://github.com/piLaboratory/TWoLife/issues]] do GitHub.
+* Visite regularmente o repositório para verificar _issues_ e _pull requests_.
+* Sempre que possível indique pessoas para _issues_ que criar ou participar (opção de _assigment_).
+* Se estiver trabalhando em um _issue_, indique isso com um assigment para você.
+* Quando encerrarem um _issue_, indique isso (_close_).
 
 ## Para começar
 * Instale git (e interfaces se quiser) em seu computador: https://help.github.com/articles/set-up-git
