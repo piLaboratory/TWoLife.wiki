@@ -31,8 +31,10 @@ Este é o repositório principal do projeto The Walk of Life (**TWoLife**). Usam
 5. Faça o [[setup para documentação Doxygen|Documentação-Doxygen#1-preparação-dos-diretórios-basta-uma-vez]].
 
 ## Ciclo de trabalho
-* [[Em seu fork|Ciclo-de-trabalho-em-seu-fork]]
-* [[Submetendo mudanças ao projeto principal|pull-requests]]
+1. Em seu fork
+  1. [[No programa|Ciclo-de-trabalho-em-seu-fork]]
+  2. [[Na documentação|Documentação-Doxygen#2-atualização-da-documentação-doxyfile-toda-vez-que-alterar-documentação]] 
+2. [[Submetendo mudanças ao projeto principal|pull-requests]]
 
 ## Links
 ### Projeto
