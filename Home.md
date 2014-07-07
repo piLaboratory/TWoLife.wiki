@@ -26,7 +26,7 @@ Este é o repositório principal do projeto The Walk of Life (**TWoLife**). Usam
 * Crie seu fork do TWoLife: 
   * Faça login no GitHub
   * Vá para o repositório do projeto (https://github.com/piLaboratory/TWoLife)
-  * Clique em _fork_ e siga as instruções em https://help.github.com/articles/fork-a-repo
+  * Clique em _fork_ e siga as instruções em https://help.github.com/articles/fork-a-repo, substituindo o repositório "Spoon-knife" pelo do nosso projeto.
 * Setup para documentação Doxygen
 
 ## Ciclo de trabalho
