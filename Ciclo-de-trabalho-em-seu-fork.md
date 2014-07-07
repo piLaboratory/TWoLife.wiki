@@ -1,35 +1,47 @@
 ## Ciclo de trabalho
-1. Em seu computador, vá para o diretório de sua cópia local do seu fork. Você deve estar no ramo principal (master), que deve estar sincronizado com sua cópia no GitHub. Para verificar use
+
+### Verifique sua cópia local
+Em seu computador, vá para o diretório de sua cópia local do seu fork. Você deve estar no ramo principal (master), que deve estar sincronizado com sua cópia no GitHub. Para verificar use
+
 `git status`
 
 Que deve retornar
 
 `On branch master`
+
 `Your branch is up-to-date with 'origin/master'`.
 
-2. Se sua cópia local estiver desatualizada em relação à do GitHub faça um pull
+Se sua cópia local estiver desatualizada em relação à do GitHub faça um pull
 
 `git pull`
 
-3. Se sua cópia local estiver avançada em relação à do GitHub siga os passos 6 a 8
+Se sua cópia local estiver avançada em relação à do GitHub siga os passos da seção
 
-4. Atualize seu fork com eventuais mudanças já adicionadas no site do projeto ():
+### Atualize sua cópia local em relação ao projeto principal
+
+Atualize seu fork com eventuais mudanças já adicionadas no site do projeto (https://github.com/piLaboratory/TWoLife). Primeiro aicione para commit eventuais modificações que ocorreram no repositório do projeto original (de onde você fez seu fork): 
 
 `git fetch upstream`
-`# Verifica e indica para commit eventuais modificações em sau cópia no GitHub`
+
+E então faça o merge das eventuais modificações (pode pedir solução manual de conflitos)
 
 `git merge upstream/master`
-`# Faz o merge com sua cópia local. Pode haver mecessidade de resolução de conflitos manual.`
 
-5. Trabalhe na sua cópia local. 
+### Faça modificações em seu fork
 
-6. Ao terminar adicione as modificações para commit:
-> git add .
+Trabalhe nos arquivos de sua cópia local. Ao terminar adicione as modificações para commit:
 
-7. Faça commit em sua cópia local (comentários informativos, por favor)
+`git add *`
 
-> git commit -m "comentário" 
+E então faça commit em sua cópia local (comentários informativos, por favor)
 
-8. Envie as mudanças para a cópia de seu fork no GitHub
+`git commit -m "comentário" `
 
-> git push origin master
+### Envie as modificações para sua cópia do fork no GitHub
+
+`git push origin master`
+
+Enquanto estiver trabalhando numa tarefa esta é a maneira de manter seu fork. Quando terminar a tarefa solicite um pull request para adicionar seu trabalho ao projeto princpal.
+
+### Finalizou uma tarefa?
+Hora de solicitar um merge com o projeto original. Veja aqui.
