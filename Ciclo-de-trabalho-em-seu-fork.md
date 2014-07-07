@@ -15,11 +15,11 @@ Se sua cópia local estiver desatualizada em relação à do GitHub faça um pul
 
 `git pull`
 
-Se sua cópia local estiver avançada em relação à do GitHub siga os passos da seção
+Se sua cópia local estiver avançada em relação à do GitHub siga os passos das seções  [[Envie as modificações ..|Envie as modificações para sua cópia do fork no GitHub]]
 
 ### Atualize sua cópia local em relação ao projeto principal
 
-Atualize seu fork com eventuais mudanças já adicionadas no site do projeto (https://github.com/piLaboratory/TWoLife). Primeiro aicione para commit eventuais modificações que ocorreram no repositório do projeto original (de onde você fez seu fork): 
+Atualize seu fork com eventuais mudanças já adicionadas no site do projeto (https://github.com/piLaboratory/TWoLife). Primeiro adicione para commit eventuais modificações que ocorreram no repositório do projeto original (de onde você fez seu fork): 
 
 `git fetch upstream`
 
