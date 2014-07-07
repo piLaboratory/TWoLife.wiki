@@ -1,6 +1,6 @@
 ## Como isso funciona?
 
-Este é o repositório principal do projeto The Walk of Life (**TWoLife**). Usamos o GitHub para programar colaborativamente o projeto.  
+Este é o repositório principal do projeto The Walk of Life (**TWoLife**). Usamos o GitHub para desenvolver colaborativamente o projeto.  
 
 ### Método de trabalho
 1. Cada participante tem uma cópia do projeto (fork), onde faz suas mudanças;
