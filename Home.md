@@ -33,3 +33,14 @@ Este é o repositório principal do projeto The Walk of Life (**TWoLife**). Usam
 * [[Em seu fork|Ciclo-de-trabalho-em-seu-fork]]
 * Submetendo mudanças ao projeto principal: https://help.github.com/articles/using-pull-requests
 
+## Links
+### Projeto
+* [site (gerado pelo Doxygen)](http://pilaboratory.github.io/TWoLife/)
+* [issues](https://github.com/piLaboratory/TWoLife/issues)
+* [Repository](https://github.com/piLaboratory/TWoLife)
+
+### Ajuda
+* [Guia rápido git](http://rogerdudler.github.io/git-guide/index.pt_BR.html)
+* [Ajuda GitHub](https://help.github.com/)
+* [GitHub workflow](http://scottchacon.com/2011/08/31/github-flow.html)
+* [Magit: interface git para emacs](http://magit.github.io/)
