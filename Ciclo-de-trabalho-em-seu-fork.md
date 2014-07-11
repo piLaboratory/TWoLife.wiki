@@ -80,24 +80,47 @@ Agora verifique mesmo para a cópia local do branch **gh-pages**
 
 e repita os procedimentos acima.
 
-## 3. Faça modificações em seu fork
+## 3. Um branch para cada tarefa
+Tenha um branch local para cada tarefa. Para criá-lo use:
+
+`git branch nomedatarefa`
+
+E para ir para o branch da tarefa use
+
+`git checkout nomedatarefa`
+
+Se este branch não estiver atualizado em relação ao master local atualize-o
+
+`git merge master`
+
+## 4. Faça modificações em seu branch local
 
 Ufa! Agora o que interessa. Trabalhe nos arquivos de sua cópia local. Ao terminar adicione as modificações para commit:
 
 `git add *`
 
-E então faça commit em sua cópia local (comentários informativos, por favor)
+E então faça commit em seu branch local (comentários informativos, por favor)
 
 `git commit -m "comentário claro e informativo" `
 
-## 4. Envie as modificações para sua cópia do fork no GitHub
+Enquanto estiver trabalhando numa tarefa esta é a maneira de manter sua cópia local. 
+
+## 5. Terminou a tarefa? 
+### 5.1. Faça merge com o master local
+Em seguida faça merge deste branch ao branch master local
+
+`git checkout master`
+
+`git merge nomedatarefa`
+
+Depois deste merge você pode apagar seu branch da tarefa.
+
+### 5.2. Envie as modificações para sua cópia do fork no GitHub
 
 `git push origin master`
 
-Enquanto estiver trabalhando numa tarefa esta é a maneira de manter seu fork. Quando terminar a tarefa solicite um pull request para adicionar seu trabalho ao projeto principal.
-
-## 5. Gere a documentação Doxygen
+## 6. Gere a documentação Doxygen
 Instruções [[aqui|Documentação-Doxygen#2-atualização-da-documentação-doxyfile-toda-vez-que-alterar-documentação]].
 
-## 6. Finalizou uma tarefa?
-Hora de solicitar um merge com o projeto original. Veja [[aqui|pull-requests]].
+## 7. Proponha o merge de seu fork com o fork do projeto
+Depois que tudo está funcionando perfeitamente em sua cópia local e você já atualizou a cópia remota é Hora de solicitar um merge com o projeto original. Veja [[aqui|pull-requests]].
