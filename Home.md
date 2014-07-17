@@ -42,7 +42,9 @@ Este é o repositório principal do projeto The Walk of Life (**TWoLife**). Usam
 * [Repositório](https://github.com/piLaboratory/TWoLife)
 
 ### Ajuda
-* [Guia rápido git](http://rogerdudler.github.io/git-guide/index.pt_BR.html)
+* [Minimal guide to git and GitHub](http://kbroman.org/github_tutorial/)
+* [Referência rápida git](http://rogerdudler.github.io/git-guide/index.pt_BR.html)
+* [Ótimo cartão de referência, imprima!](https://cloud.github.com/downloads/AlexZeitler/gitcheatsheet/gitcheatsheet.pdf)
 * [Ajuda GitHub](https://help.github.com/)
 * [GitHub workflow](http://scottchacon.com/2011/08/31/github-flow.html)
 * [Magit: interface git para emacs](http://magit.github.io/)
