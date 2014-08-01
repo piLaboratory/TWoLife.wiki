@@ -47,4 +47,4 @@ A cada vez que o código ou comentários sofrem mudanças que afetem a documenta
 
 * Por fim, ainda neste diretório e branch, envie as mudanças para sua cópia do fork no GitHub
 
-`git pull`
+`git push origin gh-pages`
