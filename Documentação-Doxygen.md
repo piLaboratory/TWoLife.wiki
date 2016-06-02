@@ -22,6 +22,8 @@ A cada vez que o código ou comentários sofrem mudanças que afetem a documenta
 
 `git clone git@github.com:YOUR-GITHUB-USERNAME/TWoLife.git -b gh-pages --single-branch .`
 
+*Preste atenção ao ponto no final do comando. A sua pasta html/ agora deve conter vários arquivos html, png js etc., não apenas uma subpasta TWoLife.*
+
 * Pronto! Agora temos um diretório **html** para receber os arquivos gerados pelo Doxygen e enviá-los ao branch **gh-pages** no GitHub. **Não edite nada neste diretório**, o Doxygen fará o serviço. 
 
 
