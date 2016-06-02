@@ -24,7 +24,32 @@ A cada vez que o código ou comentários sofrem mudanças que afetem a documenta
 
 * Pronto! Agora temos um diretório **html** para receber os arquivos gerados pelo Doxygen e enviá-los ao branch **gh-pages** no GitHub. **Não edite nada neste diretório**, o Doxygen fará o serviço. 
 
-## 2. Atualização da documentação Doxyfile (toda vez que alterar documentação)
+
+## 2. Configuração automática da atualização da documentação
+
+Crie um arquivo dentro do **diretório principal** (não o html), em `.git/hooks/post-commit` com o seguinte conteúdo:
+
+    #!/bin/bash
+    # post-commit hook que automaticamente compila a documentação e, se não houver
+    # erros, dá commit e push no gh-pages
+    set -e
+    
+    [[ "$(git symbolic-ref --short HEAD)" == "master" ]] || exit 0
+    
+    last_rev="$(git rev-parse HEAD)"
+    
+    doxygen Doxyfile
+    
+    if [ $? ]; then
+        cd html/
+        git add .
+        git commit -m "Updating doxygen docs for rev ${last_rev}"
+        git push origin gh-pages
+    fi
+
+A seguir, torne este arquivo executável rodando `chmod +x .git/hooks/post-commit`. Pronto! A cada commit o git vai automaticamente gerar a nova documentação e atualizá-la!
+
+## 3. Alternativamente: atualização manual da documentação Doxyfile
 
 * Quando terminar [[o trabalho nos arquivos do branch master|Ciclo-de-trabalho-em-seu-fork]] , execute o Doxygen. Isto vai atualizar a documentação no diretório **html**, criado e configurado conforme o [[passo 1|Documentação-Doxygen#1-preparação-dos-diretórios-basta-uma-vez]], acima.
 
