@@ -19,15 +19,8 @@ A cada vez que o código ou comentários sofrem mudanças que afetem a documenta
 `HTML_OUTPUT            = html`
 
 * Mude para o diretório **html** que você criou. Dentro dele crie uma nova cópia do seu fork do projeto
-`git clone https://github.com/piLaboratory/TWoLife`
 
-* Ainda neste diretório, mude para o branch **gh-pages** e já o associe com o branch remoto:
-
-`git checkout origin/gh-pages -b gh-pages`
-
-* Agora você deve estar no branch **gh-pages** do diretório **html**. **Se está certo disso.** remova o branch **master** desta cópia local com
-
-`git branch -d master`
+`git clone git@github.com:YOUR-GITHUB-USERNAME/TWoLife.git -b gh-pages --single-branch .`
 
 * Pronto! Agora temos um diretório **html** para receber os arquivos gerados pelo Doxygen e enviá-los ao branch **gh-pages** no GitHub. **Não edite nada neste diretório**, o Doxygen fará o serviço. 
 
