@@ -40,7 +40,7 @@ Crie um arquivo dentro do **diretório principal** (não o html), em `.git/hooks
     
     doxygen Doxyfile
     
-    if [ $? ]; then
+    if [ $? == 0 ]; then
         cd html/
         git add .
         git commit -m "Updating doxygen docs for rev ${last_rev}"
